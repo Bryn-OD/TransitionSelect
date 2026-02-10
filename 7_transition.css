@@ -1,0 +1,186 @@
+#menuItems {
+Position: fixed;
+Flex-direction: column;
+Background-color: black;
+Width: 100px;
+Top:0;
+Bottom:0;
+Left:0;
+Display:inline-block;
+}
+
+Button {
+Background-color: Blue;
+Color:white;
+Boarder: 20px solid blue;
+}
+
+Button:hover {
+Color: black;
+Background-color: yellow;
+}
+
+
+#jumpMenu {
+Display:none;
+Position:absolute;
+List-style:none;
+}
+
+#jumpMenu:hover {
+Background-color:blue;
+Color:Black;
+}
+
+#jumpMenu li a{
+Display:block;
+}
+
+#jumpMenu li a:hover{
+Background-color:blue;
+Color:Black;
+}
+
+#menuItems #jumpMenu {
+Display:none;
+}
+
+#menuItems:hover #jumpMenu {
+Background-color: yellow;
+Display:block;
+}
+
+#menuItems:hover button[href="services.html"]:not(keep-top) {
+Margin-top:225px;
+}
+
+header {
+Text-align:center;
+Font-size:20px;
+}
+
+h1 {
+Text-align:center;
+}
+
+
+#container {
+Gap: 70px;
+Display: flex;
+Flex-wrap: wrap;
+Position: relative;
+Left: 100px;
+color: gray;
+}
+
+#a1:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a2:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a3:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a4:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a5:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a6:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a7:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a8:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a9:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+#a10:hover {
+Color:black;
+Transform: scale(1.05);
+Transition: all 2s ease-in-out;
+}
+
+
+#container p:nth-of-type(odd)::First-letter{
+Font-size: 36px;
+Font:times New Roman;
+}
+
+#a1, #a2, #a3{
+Display: in-line block;
+Height: 400px;
+Width: 300px;
+Transition: all 2s ease-in-out;
+}
+
+
+#a4, #a5, #a6 {
+Display: in-line block
+Height: 400px;
+Width: 300px;
+Transition: all 2s ease-in-out;
+}
+
+#a7, #a8, #a9, #a10 {
+Display: in-line block
+Height: 400px;
+Width: 300px;
+Transition: all 2s ease-in-out;
+}
+
+a[href*="http://www.google.com"]::after{
+content: url(arrow.png);
+Margin-left: 5px;
+Display:inline-block;
+}
+
+a[href="http://www.google.com"]{
+
+}
+
+#thanks {
+position: fixed;
+Right:0;
+bottom:20px;
+Background-color: lightBlue;
+Color:Blue;
+Font-size: 30px;
+}
+
+Footer {
+Margin-left:100px;
+}
+
